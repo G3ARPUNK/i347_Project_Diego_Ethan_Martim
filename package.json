@@ -1,7 +1,7 @@
 {
-  "name": "docker-test",
+  "name": "horloge",
   "version": "1.0.0",
-  "description": "Page web très simple pour tester Docker",
+  "description": "Horloge permet de voir l'heure de partout autour du globe.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"

@@ -54,19 +54,19 @@ const page = `<!DOCTYPE html>
     <p>Choisis une ville :</p>
 
     <select id="timezone">
-      <option value="Europe/Zurich">Zurich 🇨🇭</option>
-      <option value="Europe/Paris">Paris 🇫🇷</option>
-      <option value="Europe/London">Londres 🇬🇧</option>
-      <option value="Europe/Berlin">Berlin 🇩🇪</option>
-      <option value="America/New_York">New York 🇺🇸</option>
-      <option value="America/Los_Angeles">Los Angeles 🇺🇸</option>
-      <option value="America/Sao_Paulo">São Paulo 🇧🇷</option>
-      <option value="Asia/Tokyo">Tokyo 🇯🇵</option>
-      <option value="Asia/Shanghai">Shanghai 🇨🇳</option>
-      <option value="Asia/Dubai">Dubai 🇦🇪</option>
-      <option value="Asia/Kolkata">Mumbai 🇮🇳</option>
-      <option value="Australia/Sydney">Sydney 🇦🇺</option>
-      <option value="Pacific/Auckland">Auckland 🇳🇿</option>
+      <option value="Europe/Zurich">Zurich</option>
+      <option value="Europe/Paris">Paris</option>
+      <option value="Europe/London">Londres</option>
+      <option value="Europe/Berlin">Berlin</option>
+      <option value="America/New_York">New York</option>
+      <option value="America/Los_Angeles">Los Angeles</option>
+      <option value="America/Sao_Paulo">São Paulo</option>
+      <option value="Asia/Tokyo">Tokyo</option>
+      <option value="Asia/Shanghai">Shanghai</option>
+      <option value="Asia/Dubai">Dubai</option>
+      <option value="Asia/Kolkata">Mumbai</option>
+      <option value="Australia/Sydney">Sydney</option>
+      <option value="Pacific/Auckland">Auckland</option>
     </select>
 
     <div id="clock"></div>
@@ -98,7 +98,7 @@ const page = `<!DOCTYPE html>
 http
   .createServer((req, res) => {
     res.writeHead(200, {
-      "Content-Type": "text/html; charset=utf-8"
+      "Content-Type": "text/html; charset=utf-8",
     });
 
     res.end(page);
