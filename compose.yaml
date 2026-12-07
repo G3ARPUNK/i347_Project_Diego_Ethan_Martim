@@ -1,0 +1,21 @@
+
+services:
+  dev:
+    build: .
+    container_name: hello-docker-dev
+    environment:
+      - NODE_ENV=development
+      - PORT=3000
+    ports:
+      - "3000:3000"
+    command: node --watch server.js
+
+  prod:
+    build: .
+    container_name: hello-docker-prod
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+    ports:
+      - "8080:3000"
+    command: node server.js
