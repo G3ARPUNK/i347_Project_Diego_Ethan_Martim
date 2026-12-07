@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-
-=======
->>>>>>> d247ac5e38c7ef8eb36fc3d95500564974bc7327
 const http = require("http");
 
 const PORT = process.env.PORT || 3000;
@@ -12,7 +8,6 @@ const page = `<!DOCTYPE html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hello Docker</title>
-<<<<<<< HEAD
 
   <style>
     body {
@@ -97,28 +92,15 @@ const page = `<!DOCTYPE html>
     updateClock();
     setInterval(updateClock, 1000);
   </script>
-=======
-  <style>
-    body { font-family: sans-serif; display: grid; place-items: center; height: 100vh; margin: 0; background: #0f172a; color: #f8fafc; }
-    h1 { font-size: 3rem; }
-  </style>
-</head>
-<body>
-  <h1>Tung tung tung sahur</h1>
->>>>>>> d247ac5e38c7ef8eb36fc3d95500564974bc7327
 </body>
 </html>`;
 
 http
   .createServer((req, res) => {
-<<<<<<< HEAD
     res.writeHead(200, {
       "Content-Type": "text/html; charset=utf-8"
     });
 
-=======
-    res.writeHead(200, { "Content-Type": "text/html; charset=utf-8" });
->>>>>>> d247ac5e38c7ef8eb36fc3d95500564974bc7327
     res.end(page);
   })
   .listen(PORT, "0.0.0.0", () => {
